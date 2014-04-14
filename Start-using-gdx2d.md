@@ -1,0 +1,1 @@
+Two bootstrap projects are available for desktop and Android. They can be imported in Eclipse to work quickly with a functional `gdx2d` project.
